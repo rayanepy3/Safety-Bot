@@ -1,6 +1,6 @@
 # Safety Bot
 
-🏎️ Un bot Discord qui donne le calendrier, les résultats et les classements de la Formule 1. Son nom vient de la *safety car*.
+🏎️ Un bot Discord qui donne le calendrier, les résultats et les classements de la Formule 1.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
 ![Discord.py](https://img.shields.io/badge/Discord.py-Bot-5865F2?logo=discord&logoColor=white)
